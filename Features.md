@@ -32,10 +32,13 @@ Spnotify, a Spotify clone, is a website for users to listen to music.
 ## 1. Search
 * Users will be able to search for artists, albums, or songs in a search bar.
 
-## 2. Number of Plays
+## 2. Image Uploads
+* Users will be able to upload images for their user profile and playlists.
+
+## 3. Number of Plays
 * Users will be able to see how many times a song has been played.
 
-## 3. Follows
+## 4. Follows
 * Users will be able to see how many followers an artist has.
 * Users that are logged in will be able to follow or unfollow an artist.
 * Users that are logged in will be able to see the artists they follow in their profile page.
