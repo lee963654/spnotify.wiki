@@ -7,18 +7,22 @@
 ![image](https://github.com/lee963654/spnotify/assets/121645900/3c0e6395-4905-48f4-b997-b37345f41a03)
 
 ## Landing Page - User not logged in
-![image](https://github.com/lee963654/spnotify/assets/121645900/14b60bc7-9cd5-4d98-b0e1-131e910df8ad)
+![image](https://github.com/lee963654/spnotify/assets/121645900/d677ec06-7069-4005-8083-b6536d2c0e18)
 
 ## Landing Page - Logged in user
-![image](https://github.com/lee963654/spnotify/assets/121645900/6702ebca-1e81-47da-a04f-58b4fc947a2f)
+![image](https://github.com/lee963654/spnotify/assets/121645900/7ef27ee0-42b1-46a3-93a6-e0b88fa8cee4)
 
 ## Artist Page
-![image](https://github.com/lee963654/spnotify/assets/121645900/0ee7815a-9da7-42e6-901f-a9b1ee6db17f)
+![image](https://github.com/lee963654/spnotify/assets/121645900/d8f44218-7019-45af-842e-b118fbe98a1f)
 
 ## Album Page
-![image](https://github.com/lee963654/spnotify/assets/121645900/bab17ca8-987d-43a2-b2ce-9bd48883e085)
+![image](https://github.com/lee963654/spnotify/assets/121645900/157c7b51-c2b1-453f-9ef6-2eaffa95b042)
 
 ## Song Page
-![image](https://github.com/lee963654/spnotify/assets/121645900/60614d70-c4cb-47f7-a6c9-2c4a40f3d749)
+![image](https://github.com/lee963654/spnotify/assets/121645900/719dec75-97a0-41e9-ac60-cd37df2a0a30)
+
+## Playlist Create/Edit Page
+![image](https://github.com/lee963654/spnotify/assets/121645900/951138cc-36e5-4fec-8fd9-56ee65d94bd2)
+
 
 
