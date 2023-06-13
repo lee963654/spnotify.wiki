@@ -16,13 +16,20 @@
 ![image](https://github.com/lee963654/spnotify/assets/121645900/d8f44218-7019-45af-842e-b118fbe98a1f)
 
 ## Album Page
-![image](https://github.com/lee963654/spnotify/assets/121645900/157c7b51-c2b1-453f-9ef6-2eaffa95b042)
+![image](https://github.com/lee963654/spnotify/assets/121645900/1f5fe3ee-9b46-4243-af27-38009fc30403)
 
 ## Song Page
 ![image](https://github.com/lee963654/spnotify/assets/121645900/719dec75-97a0-41e9-ac60-cd37df2a0a30)
 
 ## Playlist Create/Edit Page
 ![image](https://github.com/lee963654/spnotify/assets/121645900/951138cc-36e5-4fec-8fd9-56ee65d94bd2)
+
+## Album Review Page
+![image](https://github.com/lee963654/spnotify/assets/121645900/5fcdc522-5a75-412a-bf37-1f707853b5ec)
+
+## Album Review
+![image](https://github.com/lee963654/spnotify/assets/121645900/614009d9-2bfd-4ffa-adb8-9f6365d7bdd1)
+
 
 
 
